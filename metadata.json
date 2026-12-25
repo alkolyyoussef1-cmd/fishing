@@ -1,0 +1,6 @@
+{
+  "name": "FISHING – فيشينج",
+  "description": "لعبة صيد الأسماك البحرية التفاعلية ثلاثية الأبعاد المظهر مع محفظة تجريبية وبنية جاهزة للربط مع TOMOX CHAT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

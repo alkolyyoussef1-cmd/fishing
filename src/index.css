@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: #021633;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: 'Changa', 'Cairo', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-stroke-dark {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(3, 21, 52, 0.9);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+.text-stroke-gold {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2.5px rgba(74, 34, 0, 0.95);
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+.ocean-panel {
+  background: linear-gradient(180deg, rgba(16, 128, 224, 0.96) 0%, rgba(10, 74, 152, 0.98) 100%);
+  border: 2.5px solid rgba(154, 232, 255, 0.72);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -4px 12px rgba(2, 26, 66, 0.65),
+    0 14px 36px rgba(1, 13, 36, 0.75);
+}
+
+.ocean-panel-inner {
+  background: linear-gradient(180deg, rgba(112, 208, 252, 0.94) 0%, rgba(62, 162, 232, 0.94) 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  box-shadow: inset 0 2px 6px rgba(8, 58, 120, 0.25);
+}
+
+.gold-btn {
+  background: linear-gradient(180deg, #ffe26a 0%, #f59e0b 58%, #c96b00 100%);
+  border: 2px solid #fff3b8;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.75),
+    0 4px 0 #7c3f00,
+    0 8px 18px rgba(0, 0, 0, 0.45);
+  color: #3d1d00;
+}
+
+.gold-btn:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.gold-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.6),
+    0 2px 0 #7c3f00,
+    0 4px 10px rgba(0, 0, 0, 0.45);
+}
+
+.aqua-btn {
+  background: linear-gradient(180deg, #5be3ff 0%, #1698ea 60%, #095ba8 100%);
+  border: 2px solid rgba(212, 248, 255, 0.85);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.55),
+    0 3px 0 #05366b,
+    0 6px 14px rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+}
+
+.aqua-btn:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.aqua-btn:active:not(:disabled) {
+  transform: translateY(1.5px);
+}
+
+.coral-btn {
+  background: linear-gradient(180deg, #ff9945 0%, #e65100 65%, #992a00 100%);
+  border: 2px solid #ffd5a8;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.5),
+    0 3px 0 #5e1900,
+    0 6px 14px rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+}
+
+.ticker-scroll::-webkit-scrollbar,
+.modal-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ticker-scroll::-webkit-scrollbar-track,
+.modal-scroll::-webkit-scrollbar-track {
+  background: rgba(5, 36, 82, 0.25);
+  border-radius: 999px;
+}
+
+.ticker-scroll::-webkit-scrollbar-thumb,
+.modal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(154, 232, 255, 0.55);
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
